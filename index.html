@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelEase | Discover The World With Confidence</title>
+  <meta name="description" content="TravelEase is a premium travel agency helping you discover the world's most beautiful destinations with confidence, comfort, and unforgettable experiences.">
+
+  <!-- Google Fonts: Playfair Display (display/luxury) + Poppins (body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       NAVIGATION — sticky glass navbar
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+
+      <a href="#home" class="logo">
+        <span class="logo__icon">
+          <i class="fa-solid fa-location-dot logo__pin"></i>
+          <i class="fa-solid fa-plane logo__plane"></i>
+        </span>
+        <span class="logo__text">Travel<em>Ease</em></span>
+      </a>
+
+      <!-- Single CSS-only toggle controls the one nav below (no JS, no duplicate menus) -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle__input">
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#home" class="is-active">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#packages" class="btn btn--primary btn--pill nav-links__mobile-cta">Book Now</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#packages" class="btn btn--primary btn--pill nav-cta">Book Now</a>
+        <label for="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </label>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- =========================================================
+       HERO SECTION
+  ========================================================== -->
+  <section class="hero" id="home">
+    <div class="hero__media">
+      <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1800&q=80" alt="Traveler overlooking a majestic mountain range at sunrise">
+      <div class="hero__scrim"></div>
+    </div>
+
+    <div class="container hero__content">
+      <p class="eyebrow eyebrow--light"><i class="fa-solid fa-compass"></i> Premium Travel Experiences</p>
+      <h1 class="hero__title">Discover The World<br>With <span>Confidence</span></h1>
+      <p class="hero__subtitle">Hand-crafted journeys to the planet's most breathtaking places — curated by experts, delivered with white-glove care from the first click to the final landing.</p>
+
+      <div class="hero__actions">
+        <a href="#destinations" class="btn btn--primary btn--lg">Explore Tours</a>
+        <a href="#packages" class="btn btn--ghost btn--lg">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- Floating glass statistic cards -->
+    <div class="stats-float">
+      <div class="stat-card">
+        <i class="fa-solid fa-users stat-card__icon"></i>
+        <div>
+          <span class="stat-card__number">15K+</span>
+          <span class="stat-card__label">Happy Travelers</span>
+        </div>
+      </div>
+      <div class="stat-card stat-card--elevated">
+        <i class="fa-solid fa-earth-americas stat-card__icon"></i>
+        <div>
+          <span class="stat-card__number">120+</span>
+          <span class="stat-card__label">Destinations</span>
+        </div>
+      </div>
+      <div class="stat-card">
+        <i class="fa-solid fa-star stat-card__icon"></i>
+        <div>
+          <span class="stat-card__number">4.9</span>
+          <span class="stat-card__label">Average Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flight-path divider — the page's signature motif, echoed before each major section -->
+  <div class="flight-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 80" preserveAspectRatio="none">
+      <path class="flight-divider__path" d="M0,40 C 250,90 350,-10 600,40 C 850,90 950,-10 1200,40"/>
+    </svg>
+    <i class="fa-solid fa-plane flight-divider__plane"></i>
+  </div>
+
+  <!-- =========================================================
+       POPULAR DESTINATIONS
+  ========================================================== -->
+  <section class="section" id="destinations">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><i class="fa-solid fa-map-location-dot"></i> Where To Next</p>
+        <h2 class="section-title">Popular Destinations</h2>
+        <p class="section-desc">Six iconic corners of the world, each one worth crossing an ocean for.</p>
+      </div>
+
+      <div class="dest-grid">
+
+        <article class="dest-card">
+          <div class="dest-card__media">
+            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=900&q=80" alt="Overwater villas in the turquoise lagoon of the Maldives">
+            <span class="dest-card__price">from $1,899</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Maldives <i class="fa-solid fa-location-dot"></i></h3>
+            <p>Overwater villas, glass-clear lagoons, and sunsets that stop conversations mid-sentence.</p>
+            <a href="#contact" class="dest-card__cta">Book Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-card__media">
+            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80" alt="Iconic blue-domed churches of Santorini overlooking the caldera">
+            <span class="dest-card__price">from $1,499</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Santorini <i class="fa-solid fa-location-dot"></i></h3>
+            <p>Whitewashed cliffs, blue domes, and the kind of sunset that ends up as your new wallpaper.</p>
+            <a href="#contact" class="dest-card__cta">Book Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-card__media">
+            <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=80" alt="Snow-capped peaks of the Swiss Alps under a clear sky">
+            <span class="dest-card__price">from $2,199</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Swiss Alps <i class="fa-solid fa-location-dot"></i></h3>
+            <p>Alpine villages, cable cars into the clouds, and cocoa that actually tastes better up here.</p>
+            <a href="#contact" class="dest-card__cta">Book Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-card__media">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="Dubai skyline with the Burj Khalifa at dusk">
+            <span class="dest-card__price">from $1,299</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Dubai <i class="fa-solid fa-location-dot"></i></h3>
+            <p>Desert dunes by morning, record-breaking skylines by night. Two cities in one trip.</p>
+            <a href="#contact" class="dest-card__cta">Book Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-card__media">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80" alt="Terraced rice paddies and temples in Bali">
+            <span class="dest-card__price">from $999</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Bali <i class="fa-solid fa-location-dot"></i></h3>
+            <p>Emerald rice terraces, cliffside temples, and mornings that start with slow coffee.</p>
+            <a href="#contact" class="dest-card__cta">Book Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <div class="dest-card__media">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80" alt="The Eiffel Tower in Paris framed by tree-lined avenues">
+            <span class="dest-card__price">from $1,199</span>
+          </div>
+          <div class="dest-card__body">
+            <h3>Paris <i class="fa-solid fa-location-dot"></i></h3>
+            <p>Cafés on every corner, art at every turn, and the tower that never gets old.</p>
+            <a href="#contact" class="dest-card__cta">Book Now <i class="fa-solid fa-arrow-right-long"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       WHY CHOOSE TRAVELEASE
+  ========================================================== -->
+  <section class="section section--tint" id="about">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><i class="fa-solid fa-shield-heart"></i> Why Travelers Trust Us</p>
+        <h2 class="section-title">Why Choose TravelEase</h2>
+        <p class="section-desc">Fifteen years of getting the details right, so your only job is to enjoy the view.</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>Expert Guides</h3>
+          <p>Local specialists who know the shortcut, the hidden viewpoint, and the best table in town.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-hotel"></i></div>
+          <h3>Luxury Hotels</h3>
+          <p>Hand-vetted stays, from boutique riads to five-star resorts — comfort is never negotiable.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-tags"></i></div>
+          <h3>Best Price Guarantee</h3>
+          <p>Find it cheaper elsewhere within 48 hours and we'll match it, plus give you 10% back.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon"><i class="fa-solid fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>A real person, any time zone, any hour — because trips rarely go wrong on schedule.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="flight-divider flight-divider--reverse" aria-hidden="true">
+    <svg viewBox="0 0 1200 80" preserveAspectRatio="none">
+      <path class="flight-divider__path" d="M0,40 C 250,90 350,-10 600,40 C 850,90 950,-10 1200,40"/>
+    </svg>
+    <i class="fa-solid fa-plane flight-divider__plane"></i>
+  </div>
+
+  <!-- =========================================================
+       EXCLUSIVE TOUR PACKAGES — boarding-pass ticket cards
+  ========================================================== -->
+  <section class="section" id="packages">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><i class="fa-solid fa-ticket"></i> Ready For Boarding</p>
+        <h2 class="section-title">Exclusive Tour Packages</h2>
+        <p class="section-desc">Three itineraries, one boarding pass each. Pick your journey and we'll handle the rest.</p>
+      </div>
+
+      <div class="ticket-grid">
+
+        <article class="ticket">
+          <div class="ticket__main">
+            <span class="ticket__tag">Adventure</span>
+            <h3 class="ticket__title">Peaks &amp; Trails</h3>
+            <p class="ticket__desc">For travelers who measure a trip in summits reached and trails logged.</p>
+            <ul class="ticket__features">
+              <li><i class="fa-solid fa-check"></i> Guided alpine trekking</li>
+              <li><i class="fa-solid fa-check"></i> Basecamp lodging</li>
+              <li><i class="fa-solid fa-check"></i> Gear &amp; safety kit included</li>
+              <li><i class="fa-solid fa-check"></i> Small group of 8 max</li>
+            </ul>
+          </div>
+          <div class="ticket__stub">
+            <div class="ticket__stub-row">
+              <span class="ticket__label">Duration</span>
+              <span class="ticket__value">7 Days</span>
+            </div>
+            <div class="ticket__stub-row">
+              <span class="ticket__label">Price</span>
+              <span class="ticket__price">$1,299</span>
+            </div>
+            <div class="ticket__barcode" aria-hidden="true"></div>
+            <a href="#contact" class="btn btn--outline ticket__cta">Book Now</a>
+          </div>
+        </article>
+
+        <article class="ticket ticket--popular">
+          <span class="ticket__badge"><i class="fa-solid fa-crown"></i> Most Popular</span>
+          <div class="ticket__main">
+            <span class="ticket__tag">Family</span>
+            <h3 class="ticket__title">Together Escape</h3>
+            <p class="ticket__desc">Easy pacing, kid-friendly stops, and memories built for every generation.</p>
+            <ul class="ticket__features">
+              <li><i class="fa-solid fa-check"></i> Family suites &amp; connecting rooms</li>
+              <li><i class="fa-solid fa-check"></i> Kid-friendly excursions</li>
+              <li><i class="fa-solid fa-check"></i> All meals included</li>
+              <li><i class="fa-solid fa-check"></i> Dedicated family concierge</li>
+            </ul>
+          </div>
+          <div class="ticket__stub">
+            <div class="ticket__stub-row">
+              <span class="ticket__label">Duration</span>
+              <span class="ticket__value">10 Days</span>
+            </div>
+            <div class="ticket__stub-row">
+              <span class="ticket__label">Price</span>
+              <span class="ticket__price">$1,799</span>
+            </div>
+            <div class="ticket__barcode" aria-hidden="true"></div>
+            <a href="#contact" class="btn btn--primary ticket__cta">Book Now</a>
+          </div>
+        </article>
+
+        <article class="ticket">
+          <div class="ticket__main">
+            <span class="ticket__tag">Luxury Escape</span>
+            <h3 class="ticket__title">The Signature Suite</h3>
+            <p class="ticket__desc">Private transfers, five-star everything, and a itinerary built entirely around you.</p>
+            <ul class="ticket__features">
+              <li><i class="fa-solid fa-check"></i> Private airport transfers</li>
+              <li><i class="fa-solid fa-check"></i> Five-star resort stays</li>
+              <li><i class="fa-solid fa-check"></i> Personal travel concierge</li>
+              <li><i class="fa-solid fa-check"></i> Priority reservations &amp; upgrades</li>
+            </ul>
+          </div>
+          <div class="ticket__stub">
+            <div class="ticket__stub-row">
+              <span class="ticket__label">Duration</span>
+              <span class="ticket__value">12 Days</span>
+            </div>
+            <div class="ticket__stub-row">
+              <span class="ticket__label">Price</span>
+              <span class="ticket__price">$3,499</span>
+            </div>
+            <div class="ticket__barcode" aria-hidden="true"></div>
+            <a href="#contact" class="btn btn--outline ticket__cta">Book Now</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TESTIMONIALS
+  ========================================================== -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><i class="fa-solid fa-quote-left"></i> Traveler Stories</p>
+        <h2 class="section-title">What Our Travelers Say</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <figure class="testimonial-card">
+          <i class="fa-solid fa-quote-right testimonial-card__mark"></i>
+          <div class="testimonial-card__stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <blockquote>Every detail was handled before we even thought to ask. The Maldives trip felt effortless from landing to check-out.</blockquote>
+          <figcaption>
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Portrait of Sarah Mitchell">
+            <div>
+              <span class="name">Sarah Mitchell</span>
+              <span class="role">Honeymoon Package</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial-card">
+          <i class="fa-solid fa-quote-right testimonial-card__mark"></i>
+          <div class="testimonial-card__stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <blockquote>Our guide in the Alps knew every trail by heart. It felt less like a tour and more like traveling with an old friend.</blockquote>
+          <figcaption>
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Portrait of David Chen">
+            <div>
+              <span class="name">David Chen</span>
+              <span class="role">Adventure Package</span>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial-card">
+          <i class="fa-solid fa-quote-right testimonial-card__mark"></i>
+          <div class="testimonial-card__stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <blockquote>Traveling with three kids used to stress me out. TravelEase's family concierge made Bali the easiest trip we've had.</blockquote>
+          <figcaption>
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Portrait of Amara Osei">
+            <div>
+              <span class="name">Amara Osei</span>
+              <span class="role">Family Package</span>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       GALLERY
+  ========================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><i class="fa-solid fa-images"></i> Moments Worth Keeping</p>
+        <h2 class="section-title">Travel Gallery</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--tall">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80" alt="Open road cutting through a scenic landscape">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=800&q=80" alt="Tropical beach with turquoise water">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1496950866446-32945f0e2c0e?auto=format&fit=crop&w=800&q=80" alt="Flat lay of travel essentials, camera and passport">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=800&q=80" alt="Hot air balloons rising over Cappadocia at sunrise">
+        </div>
+        <div class="gallery-item gallery-item--wide">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80" alt="Coastal cliffside village at golden hour">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?auto=format&fit=crop&w=800&q=80" alt="Traveler walking through a narrow European alley">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       NEWSLETTER
+  ========================================================== -->
+  <section class="newsletter">
+    <div class="container newsletter__inner">
+      <i class="fa-solid fa-paper-plane newsletter__icon"></i>
+      <h2>Get Fare Drops &amp; Hidden-Gem Itineraries</h2>
+      <p>Join 15,000+ travelers who get first access to price drops and new destinations, twice a month, zero spam.</p>
+      <form class="newsletter__form" action="#" onsubmit="return false;">
+        <label for="newsletter-email" class="sr-only">Email address</label>
+        <i class="fa-solid fa-envelope newsletter__form-icon"></i>
+        <input type="email" id="newsletter-email" placeholder="Enter your email address" required>
+        <button type="submit" class="btn btn--primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+
+      <div class="footer__brand">
+        <a href="#home" class="logo logo--footer">
+          <span class="logo__icon">
+            <i class="fa-solid fa-location-dot logo__pin"></i>
+            <i class="fa-solid fa-plane logo__plane"></i>
+          </span>
+          <span class="logo__text">Travel<em>Ease</em></span>
+        </a>
+        <p>Premium, hand-crafted journeys to the world's most beautiful places — since 2010.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About Us</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Destinations</h4>
+        <a href="#destinations">Maldives</a>
+        <a href="#destinations">Santorini</a>
+        <a href="#destinations">Swiss Alps</a>
+        <a href="#destinations">Dubai</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Booking Terms</a>
+        <a href="#">Cancellation Policy</a>
+        <a href="#">Travel Insurance</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-location-dot"></i> 42 Aviator Lane, Rawalpindi, PK</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+        <p><i class="fa-solid fa-envelope"></i> hello@travelease.com</p>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; 2026 TravelEase. All rights reserved.</p>
+        <p>Designed &amp; built by <strong>Alishba Humar</strong> — Synent Technologies Web Development Internship</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
