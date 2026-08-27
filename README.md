@@ -1,67 +1,155 @@
-# ✈️ TravelEase — Premium Travel Agency Landing Page
+# ✈️ TravelEase
 
-A modern, visually rich and fully responsive **travel agency landing page** developed as **Task 2 of the Synent Technologies Web Development & Design Internship**.
+### Premium Travel Agency Landing Page
 
-**TravelEase** is a fictional premium travel brand designed to provide an elegant and engaging online travel experience through beautiful destinations, curated tour packages, customer testimonials, and travel-inspired visual elements.
+> A modern, responsive and visually immersive travel agency landing page built with **HTML5 and CSS3**, designed with a premium travel-focused UI/UX.
 
-The project focuses on creating a **professional, real-world website experience using only HTML5 and CSS3**, without JavaScript or frontend frameworks.
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=for-the-badge\&logo=fontawesome\&logoColor=white)](https://fontawesome.com/)
+[![Google Fonts](https://img.shields.io/badge/Google%20Fonts-4285F4?style=for-the-badge\&logo=googlefonts\&logoColor=white)](https://fonts.google.com/)
 
 ---
 
-## 🌍 Project Overview
+## 📌 About The Project
 
-TravelEase is designed with the visual style of modern travel platforms such as **Airbnb, Booking.com, and Expedia**, while maintaining its own unique branding and UI.
+**TravelEase** is a premium travel agency landing page developed as **Task 2 for the Synent Technologies Web Development & Design Internship**.
 
-The website combines:
+The project focuses on creating a realistic, modern travel website using **pure HTML5 and CSS3 without JavaScript or frontend frameworks**.
 
-* ✈️ Travel-inspired visual design
-* 🎨 Premium color palette
-* 🧊 Glassmorphism effects
-* 📱 Fully responsive layouts
-* 🛫 Boarding-pass inspired tour packages
-* 🗺️ Interactive-looking travel sections
+The design combines:
+
+* Modern UI/UX principles
+* Glassmorphism
+* Responsive layouts
+* Travel-inspired visual elements
+* Premium typography
+* Interactive CSS effects
+* Accessibility-focused markup
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+| Technology | Usage                                         |
+| ---------- | --------------------------------------------- |
+| **HTML5**  | Semantic structure & page content             |
+| **CSS3**   | Styling, layouts, animations & responsiveness |
+
+### Tools & Resources
+
+| Tool / Resource           | Usage                      |
+| ------------------------- | -------------------------- |
+| **Google Fonts**          | Playfair Display & Poppins |
+| **Font Awesome 6**        | Icons                      |
+| **Unsplash**              | Travel photography         |
+| **CSS Grid**              | Responsive layouts         |
+| **CSS Flexbox**           | Component alignment        |
+| **CSS Custom Properties** | Design system              |
+| **CSS Animations**        | Visual interactions        |
+
+### JavaScript
+
+**JavaScript:** Not used.
+
+The responsive mobile navigation is implemented using a **pure CSS checkbox toggle**.
+
+---
+
+## ✨ Key Features
+
+* 🧊 Glassmorphic sticky navigation
+* ✈️ Full-screen travel hero section
+* 🌍 Popular destinations
+* 💎 Why Choose TravelEase section
+* 🎫 Boarding-pass inspired tour packages
+* 🛫 Animated flight-path divider
 * 💬 Customer testimonials
-* 📸 Travel destination gallery
+* 📸 Responsive travel gallery
 * 📧 Newsletter subscription section
-
-The goal was to create a website that looks like a **real, launch-ready travel agency website rather than a basic student project**.
-
----
-
-## 🎯 Project Objective
-
-The main objective of this project was to practice and demonstrate:
-
-* Semantic HTML5
-* Modern CSS3
-* Responsive web design
-* CSS Grid and Flexbox
-* CSS custom properties
-* Glassmorphism UI
-* CSS animations and transitions
-* Accessibility best practices
-* Mobile-first responsive techniques
-* Creative UI/UX design without JavaScript
+* 📱 Fully responsive design
+* ♿ Accessibility-focused HTML
+* 🎨 CSS hover effects and animations
+* 🌙 Reduced-motion support
 
 ---
 
-## 🧱 Technologies Used
+## 🎨 Design System
 
-| Technology         | Purpose                             |
-| ------------------ | ----------------------------------- |
-| **HTML5**          | Semantic website structure          |
-| **CSS3**           | Styling, layout and animations      |
-| **CSS Grid**       | Responsive page layouts             |
-| **Flexbox**        | Component alignment                 |
-| **CSS Variables**  | Design system and theme consistency |
-| **Google Fonts**   | Playfair Display + Poppins          |
-| **Font Awesome 6** | Interface icons                     |
-| **Unsplash**       | Travel photography                  |
-| **JavaScript**     | ❌ Not used                          |
+### Color Palette
+
+```text
+Primary Blue    #2563EB
+Sky Blue        #38BDF8
+Emerald         #10B981
+Gold            #D4AF37
+Deep Navy       #0B1730
+```
+
+### Typography
+
+**Playfair Display**
+Used for headings and premium visual elements.
+
+**Poppins**
+Used for body text, navigation and UI components.
 
 ---
 
-## 📁 Project Structure
+## 🧩 Signature UI Elements
+
+### ✈️ Flight Path Divider
+
+A custom dashed flight route with an animated plane is used to connect different sections of the page and reinforce the travel theme.
+
+### 🎫 Boarding Pass Packages
+
+The tour packages are designed as boarding passes rather than conventional pricing cards.
+
+Each package includes:
+
+* Destination
+* Duration
+* Price
+* Package details
+* Perforated ticket section
+* Barcode element
+* Most Popular badge
+
+---
+
+## 📱 Responsive Design
+
+TravelEase is optimized for multiple screen sizes:
+
+| Device      | Breakpoint      |
+| ----------- | --------------- |
+| 🖥️ Desktop | `1440px+`       |
+| 💻 Laptop   | `1100px`        |
+| 📱 Tablet   | `768px – 900px` |
+| 📱 Mobile   | `< 640px`       |
+
+The layout automatically adapts using CSS media queries, Grid and Flexbox.
+
+---
+
+## ♿ Accessibility
+
+The project follows basic web accessibility practices, including:
+
+* Semantic HTML5 landmarks
+* Descriptive image `alt` attributes
+* Keyboard focus states
+* `:focus-visible`
+* Reduced-motion support
+* Responsive typography
+* CSS-only mobile navigation
+
+---
+
+## 📂 Project Structure
 
 ```text
 synent-task2-travelease-alishbahumar/
@@ -71,316 +159,61 @@ synent-task2-travelease-alishbahumar/
 └── README.md
 ```
 
-### `index.html`
-
-Contains the complete semantic structure of the TravelEase landing page, including navigation, hero section, destinations, packages, testimonials, gallery, newsletter and footer.
-
-### `style.css`
-
-Contains the complete visual design system, responsive layouts, animations, components, typography and mobile navigation styles.
-
-### `README.md`
-
-Project documentation and information about the website.
-
 ---
 
-## ✨ Website Sections
+## 🚀 Getting Started
 
-### 🧭 Sticky Glass Navigation
+No framework, package manager or build process is required.
 
-A modern glassmorphic navigation bar that remains visible while scrolling.
-
-Features:
-
-* TravelEase branding
-* Navigation links
-* Responsive mobile menu
-* CSS-only mobile interaction
-* Glassmorphism effect
-
----
-
-### ✈️ Hero Section
-
-The hero section introduces TravelEase with a large travel-focused visual and a strong headline.
-
-It is designed to immediately communicate:
-
-> **Explore More. Travel Better.**
-
-The section uses a premium visual hierarchy with clear call-to-action elements.
-
----
-
-### 🌎 Popular Destinations
-
-A responsive destination section showcasing popular travel locations.
-
-Each destination card includes:
-
-* Destination image
-* Location information
-* Travel details
-* Attractive hover effects
-
----
-
-### 💎 Why Choose TravelEase
-
-A dedicated section highlighting the reasons customers should choose TravelEase.
-
-Key themes include:
-
-* Carefully selected destinations
-* Premium travel experiences
-* Trusted service
-* Personalized journeys
-* Customer-focused support
-
----
-
-### 🎫 Tour Packages
-
-One of the signature components of the project.
-
-Instead of traditional pricing cards, TravelEase uses **boarding-pass inspired tour packages**.
-
-Each package includes:
-
-* Destination
-* Package duration
-* Pricing
-* Travel information
-* Barcode-inspired visual
-* Perforated ticket stub
-* "Most Popular" highlight
-
-This design was created to reinforce the travel and airline theme throughout the website.
-
----
-
-### 🛫 Flight-Path Divider
-
-A unique visual element used between sections.
-
-The divider represents a **dashed flight route with a plane**, creating a visual connection between different parts of the website.
-
-This replaces common decorative waves and gives the page a stronger travel identity.
-
----
-
-### 💬 Customer Testimonials
-
-A testimonial section featuring fictional customer feedback to create trust and demonstrate the quality of TravelEase's services.
-
----
-
-### 📸 Travel Gallery
-
-A responsive image gallery showcasing beautiful travel destinations and experiences.
-
-The gallery uses CSS layouts and hover effects to create a modern visual presentation.
-
----
-
-### 📧 Newsletter
-
-A dedicated newsletter section encourages visitors to subscribe for:
-
-* Travel deals
-* New destinations
-* Special offers
-* Travel inspiration
-
----
-
-### 🌊 Footer
-
-The footer contains important navigation and brand information along with social and contact-style elements.
-
----
-
-## 🎨 Design System
-
-TravelEase uses a premium travel-inspired color palette.
-
-| Color           | Hex       | Usage                       |
-| --------------- | --------- | --------------------------- |
-| 🔵 Primary Blue | `#2563EB` | Buttons, links and actions  |
-| 🩵 Sky Blue     | `#38BDF8` | Accents and highlights      |
-| 🟢 Emerald      | `#10B981` | Trust and secondary accents |
-| 🟡 Gold         | `#D4AF37` | Premium package highlights  |
-| 🌌 Deep Navy    | `#0B1730` | Footer and newsletter       |
-
-### Typography
-
-**Playfair Display**
-
-Used for:
-
-* Main headings
-* Hero typography
-* Premium/luxury elements
-
-**Poppins**
-
-Used for:
-
-* Body text
-* Navigation
-* Buttons
-* Cards
-* UI elements
-
-The combination creates a balance between **luxury and modern usability**.
-
----
-
-## 📱 Responsive Design
-
-The website is designed to work across different screen sizes.
-
-### 🖥️ Desktop
-
-Optimized for screens around:
-
-`1440px+`
-
-### 💻 Laptop
-
-Optimized around:
-
-`1100px`
-
-### 📱 Tablet
-
-Responsive layout around:
-
-`768px – 900px`
-
-The desktop navigation transforms into a **CSS-only slide-in mobile navigation**.
-
-### 📱 Mobile
-
-For screens below:
-
-`640px`
-
-The website switches to a single-column layout while preventing horizontal overflow.
-
----
-
-## ♿ Accessibility & Quality
-
-Accessibility and usability were considered during development.
-
-Implemented features include:
-
-* Semantic HTML5 landmarks
-* Descriptive image `alt` attributes
-* Keyboard-friendly focus states
-* `:focus-visible` styling
-* Responsive layouts
-* Reduced-motion support
-* CSS-only mobile navigation
-* No unnecessary JavaScript dependency
-
----
-
-## 🚀 How to Run the Project
-
-No installation or build process is required.
-
-### 1. Clone the repository
+### Clone the repository
 
 ```bash
 git clone <repo-url>
 ```
 
-### 2. Open the project folder
+### Navigate to the project
 
 ```bash
 cd synent-task2-travelease-alishbahumar
 ```
 
-### 3. Run the website
+### Run
 
-Simply open:
+Open `index.html` directly in your browser.
 
-```text
-index.html
-```
-
-You can double-click the file or open it using **VS Code Live Server**.
+You can also use **VS Code Live Server** for development.
 
 ---
 
-## 🌐 External Resources
+## 🎯 Internship Task
 
-### Photography
-
-Unsplash images are used for travel photography.
-
-### Icons
-
-Font Awesome 6 is used for interface and travel-related icons.
-
-### Fonts
-
-Google Fonts provides:
-
-* Playfair Display
-* Poppins
-
----
-
-## 📚 What I Learned
-
-Through this project, I strengthened my understanding of:
-
-* Semantic HTML structure
-* Advanced CSS layouts
-* CSS Grid
-* Flexbox
-* Responsive web design
-* CSS animations
-* Hover interactions
-* Glassmorphism
-* UI/UX principles
-* Accessibility
-* Mobile navigation without JavaScript
-* Building professional-looking landing pages
-
----
-
-## 🎓 Internship Information
-
-**Internship:** Synent Technologies — Web Development & Design Internship
-
-**Task:** Task 2 — Travel Agency Landing Page
-
-**Project:** TravelEase
-
-**Developer:** Alishbah Umar
-
-**Repository:** `synent-task2-travelease-alishbahumar`
+| Detail           | Information                         |
+| ---------------- | ----------------------------------- |
+| **Organization** | Synent Technologies                 |
+| **Internship**   | Web Development & Design Internship |
+| **Task**         | Task 2                              |
+| **Project**      | TravelEase                          |
+| **Category**     | Frontend Web Development            |
+| **Developer**    | Alishbah Umar                       |
 
 ---
 
 ## 👩‍💻 Author
 
-**Alishbah Umar**
+### Alishbah Umar
 
-BS Software Engineering Student
-Web Development & UI/UX Enthusiast
+**BS Software Engineering Student | Web Development & UI/UX Enthusiast**
 
 ---
 
-## ⭐ Project Highlights
+## 📜 License
 
-> **TravelEase is more than a simple landing page — it is a complete visual concept for a premium travel brand, built entirely with HTML5 and CSS3.**
+This project was created for **educational and internship purposes** as part of the Synent Technologies Web Development & Design Internship.
 
-**Built with ❤️ using HTML5 & CSS3**
+---
 
-✈️ **TravelEase — Explore More. Travel Better.**
+### ⭐ TravelEase
+
+**Explore More. Travel Better.**
+
+Built with **HTML5 + CSS3** ✈️
